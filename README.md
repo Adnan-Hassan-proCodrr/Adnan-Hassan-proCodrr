@@ -1,109 +1,107 @@
-<div align="center">
+<h1 align="center">Hi, I'm Adnan Hassan 👋</h1>
 
-# Adnan Hassan
+<p align="center">
+  <b>Frontend Developer · React & TypeScript · Growing toward Full-Stack</b><br/>
+  <i>Building interfaces. Understanding systems. Growing through code.</i>
+</p>
 
-### Frontend Developer · React & TypeScript
-
-**Building thoughtful interfaces. Writing cleaner code. Growing through projects.**
-
-I’m a Computer Science student focused on building modern, responsive web applications with React and TypeScript. I enjoy understanding how things work, improving my engineering fundamentals, and turning ideas into practical projects.
-
-<br/>
-
-<a href="https://github.com/Adnan-Hassan-proCodrr">
-  <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-161B22?style=for-the-badge&logo=github&logoColor=64FFDA" alt="GitHub"/>
-</a>
-<a href="https://adnan-hassan-procodrr-dev.netlify.app">
-  <img src="https://img.shields.io/badge/Portfolio-View%20My%20Work-161B22?style=for-the-badge&logo=googlechrome&logoColor=64FFDA" alt="Portfolio"/>
-</a>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" alt="HTML, CSS, JavaScript, TypeScript and React"/>
-
-</div>
+<p align="center">
+  <a href="https://adnan-hassan-procodrr-dev.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/muhammad-adnan-hassan-540213375"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"/></a>
+  <a href="https://github.com/Adnan-Hassan-proCodrr?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories"/></a>
+</p>
 
 ---
 
-## `01` — About Me
+## 🧭 At a Glance
 
-- 🎓 **Education:** BS Computer Science student at the University of Swabi.
-- ⚛️ **Primary Focus:** React, TypeScript, and modern frontend development.
-- 🧩 **Engineering Interests:** Reusable components, clean code, API integration, and application structure.
-- 🌱 **Expanding Into:** Node.js, Express, MongoDB, and full-stack development.
-- 🎯 **Long-Term Direction:** Become a well-rounded software engineer by learning, building, and improving consistently.
+| | |
+|:--|:--|
+| 💼 **Now** | Frontend Developer / Intern at SundayCode |
+| 🎓 **Studying** | BS Computer Science, University of Swabi (2024–2028) |
+| 🎯 **Goal** | Job-ready Junior Full-Stack / MERN Developer |
+| 🧩 **I enjoy** | Reusable components, clean code, APIs, real-world apps |
 
-I believe strong developers are built through curiosity, deliberate practice, and the habit of understanding the *why* behind the code.
+## 🛠️ Tech Stack
 
-## `02` — Technical Toolkit
+### Languages & Frontend
 
-**Core Technologies**
+<table align="center">
+<tr align="center">
+<td width="110"><img src="https://skillicons.dev/icons?i=html" width="48" alt=""/><br/><sub><b>HTML5</b></sub></td>
+<td width="110"><img src="https://skillicons.dev/icons?i=css" width="48" alt=""/><br/><sub><b>CSS3</b></sub></td>
+<td width="110"><img src="https://skillicons.dev/icons?i=js" width="48" alt=""/><br/><sub><b>JavaScript</b></sub></td>
+<td width="110"><img src="https://skillicons.dev/icons?i=ts" width="48" alt=""/><br/><sub><b>TypeScript</b></sub></td>
+</tr>
+<tr align="center">
+<td><img src="https://skillicons.dev/icons?i=react" width="48" alt=""/><br/><sub><b>React</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=redux" width="48" alt=""/><br/><sub><b>Redux</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=tailwind" width="48" alt=""/><br/><sub><b>Tailwind CSS</b></sub></td>
+<td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/antdesign/antdesign-original.svg" width="48" alt=""/><br/><sub><b>Ant Design</b></sub></td>
+</tr>
+</table>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="HTML, CSS, JavaScript and TypeScript"/>
-</p>
+### Tools & Workflow
 
-**Frontend Development**
+<table align="center">
+<tr align="center">
+<td width="110"><img src="https://skillicons.dev/icons?i=vite" width="48" alt=""/><br/><sub><b>Vite</b></sub></td>
+<td width="110"><img src="https://skillicons.dev/icons?i=git" width="48" alt=""/><br/><sub><b>Git</b></sub></td>
+<td width="110"><img src="https://skillicons.dev/icons?i=github" width="48" alt=""/><br/><sub><b>GitHub</b></sub></td>
+<td width="110"><img src="https://skillicons.dev/icons?i=vscode" width="48" alt=""/><br/><sub><b>VS Code</b></sub></td>
+</tr>
+<tr align="center">
+<td><img src="https://skillicons.dev/icons?i=npm" width="48" alt=""/><br/><sub><b>npm</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=postman" width="48" alt=""/><br/><sub><b>Postman</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=netlify" width="48" alt=""/><br/><sub><b>Netlify</b></sub></td>
+<td></td>
+</tr>
+</table>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,redux,tailwind,vite&theme=dark" alt="React, Redux, Tailwind CSS and Vite"/>
-</p>
+### 🌱 Currently Learning
 
-**Developer Tools**
+<table align="center">
+<tr align="center">
+<td width="110"><img src="https://skillicons.dev/icons?i=nodejs" width="48" alt=""/><br/><sub><b>Node.js</b></sub></td>
+<td width="110"><img src="https://skillicons.dev/icons?i=express" width="48" alt=""/><br/><sub><b>Express</b></sub></td>
+<td width="110"><img src="https://skillicons.dev/icons?i=mongodb" width="48" alt=""/><br/><sub><b>MongoDB</b></sub></td>
+<td width="110"><img src="https://skillicons.dev/icons?i=nextjs" width="48" alt=""/><br/><sub><b>Next.js</b></sub></td>
+</tr>
+</table>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm,postman,netlify&theme=dark" alt="Git, GitHub, VS Code, npm, Postman and Netlify"/>
-</p>
+## 🚀 Featured Projects
 
-**Currently Exploring · Backend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" alt="Node.js, Express and MongoDB"/>
-</p>
-
-## `03` — Selected Projects
-
-A few projects representing my hands-on learning and frontend development journey.
-
-| Project | What It Demonstrates | |
+| Project | About | Link |
 |:--|:--|:--:|
-| **React API & CRUD** | API integration and CRUD workflows | [View Repo ↗](https://github.com/Adnan-Hassan-proCodrr/react-api-integ-CRUD-operations) |
-| **TypeScript Lab** | TypeScript concepts and practical exercises | [View Repo ↗](https://github.com/Adnan-Hassan-proCodrr/mastering-typesicript) |
-| **React Practice Journey** | React fundamentals and hands-on practice | [View Repo ↗](https://github.com/Adnan-Hassan-proCodrr/react-practice-journey) |
-| **Headphone Landing Page** | Product-focused UI and frontend styling | [Live Demo ↗](https://headphone-landingpage-hassanprocodrr.netlify.app) |
-| **Just Fit Gym Website** | Website layout and responsive UI | [Live Demo ↗](https://just-fit-gym-webite-hassanprocodrr.netlify.app) |
+| 🔄 **React API & CRUD** | API integration and CRUD workflows | [Code](https://github.com/Adnan-Hassan-proCodrr/react-api-integ-CRUD-operations) |
+| 🔷 **TypeScript Lab** | TypeScript concepts and exercises | [Code](https://github.com/Adnan-Hassan-proCodrr/mastering-typesicript) |
+| ⚛️ **React Practice Journey** | React fundamentals in practice | [Code](https://github.com/Adnan-Hassan-proCodrr/react-practice-journey) |
+| 🎧 **Headphone Landing Page** | Product-focused UI and styling | [Live](https://headphone-landingpage-hassanprocodrr.netlify.app) |
+| 🏋️ **Just Fit Gym** | Responsive gym website | [Live](https://just-fit-gym-webite-hassanprocodrr.netlify.app) |
+| 🧾 **AdiTech Shop ERP** | Personal Frappe/ERPNext project for an electronics shop | — |
 
-<div align="center">
+## 💼 Experience
 
-<a href="https://github.com/Adnan-Hassan-proCodrr?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore-All%20Repositories-161B22?style=for-the-badge&logo=github&logoColor=64FFDA" alt="Explore all repositories"/>
-</a>
+- **SundayCode** · Frontend Developer / Intern · 2026 – Present
+- **HexSoftware** · Intern · Oct – Nov 2025
+- **Coding Samurai** · Intern · Sep – Oct 2025
+- **Digital Empowerment Network** · Intern · Jul – Sep 2025
 
-</div>
+## 🗺️ Roadmap
 
-## `04` — GitHub Insights
+- [x] HTML, CSS and JavaScript foundations
+- [x] React and TypeScript fundamentals
+- [ ] Deeper React, TypeScript and Redux
+- [ ] Backend with Node.js, Express and MongoDB
+- [ ] A complete full-stack project, deployed
 
-<div align="center">
+## 📈 Contributions
 
-<a href="https://github.com/Adnan-Hassan-proCodrr">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Adnan-Hassan-proCodrr&show_icons=true&hide_border=true&bg_color=0D1117&title_color=64FFDA&text_color=C9D1D9&icon_color=64FFDA" alt="GitHub statistics"/>
-</a>
-<a href="https://github.com/Adnan-Hassan-proCodrr">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adnan-Hassan-proCodrr&layout=compact&hide_border=true&bg_color=0D1117&title_color=64FFDA&text_color=C9D1D9" alt="Most used languages"/>
-</a>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Adnan-Hassan-proCodrr&bg_color=0D1117&color=C9D1D9&line=64FFDA&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
-
-</div>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Adnan-Hassan-proCodrr&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
 ---
 
-<div align="center">
-
-### BUILD · LEARN · REFACTOR · REPEAT
-
-*Learning continuously. Building intentionally. Improving every day.*
-
-</div>
+<p align="center">
+  <b>Open to learning, collaborating and junior opportunities.</b><br/>
+  <a href="https://www.linkedin.com/in/muhammad-adnan-hassan-540213375">Let's connect ↗</a>
+</p>
