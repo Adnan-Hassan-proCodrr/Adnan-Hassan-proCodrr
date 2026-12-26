@@ -1,8 +1,5 @@
-<h1 align="center">Hi, I'm Adnan Hassan 👋</h1>
-
 <p align="center">
-  <b>Frontend Developer · React & TypeScript · Growing toward Full-Stack</b><br/>
-  <i>Building interfaces. Understanding systems. Growing through code.</i>
+  <img src="./header.svg" width="100%" alt="Adnan Hassan, Frontend Developer, React and TypeScript"/>
 </p>
 
 <p align="center">
@@ -11,7 +8,7 @@
   <a href="https://github.com/Adnan-Hassan-proCodrr?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories"/></a>
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt=""/>
 
 ## 🧭 At a Glance
 
@@ -21,6 +18,8 @@
 | 🎓 **Studying** | BS Computer Science, University of Swabi (2024–2028) |
 | 🎯 **Goal** | Job-ready Junior Full-Stack / MERN Developer |
 | 🧩 **I enjoy** | Reusable components, clean code, APIs, real-world apps |
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack
 
@@ -69,6 +68,8 @@
 </tr>
 </table>
 
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt=""/>
+
 ## 🚀 Featured Projects
 
 | Project | About | Link |
@@ -79,6 +80,8 @@
 | 🎧 **Headphone Landing Page** | Product-focused UI and styling | [Live](https://headphone-landingpage-hassanprocodrr.netlify.app) |
 | 🏋️ **Just Fit Gym** | Responsive gym website | [Live](https://just-fit-gym-webite-hassanprocodrr.netlify.app) |
 | 🧾 **AdiTech Shop ERP** | Personal Frappe/ERPNext project for an electronics shop | — |
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt=""/>
 
 ## 💼 Experience
 
@@ -94,6 +97,8 @@
 - [ ] Deeper React, TypeScript and Redux
 - [ ] Backend with Node.js, Express and MongoDB
 - [ ] A complete full-stack project, deployed
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt=""/>
 
 ## 📈 Contributions
 
